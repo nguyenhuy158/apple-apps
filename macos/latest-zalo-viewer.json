@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "- self-update via apple-apps",
-  "pub_date": "2026-11-24T00:55:36Z",
+  "version": "0.4.0",
+  "notes": "- T\u1ef1 \u0111\u1ed9ng sync ch\u1ea1y n\u1ec1n b\u1eb1ng launchd, c\u1ea3 khi app \u0111\u00f3ng; C\u00e0i \u0111\u1eb7t > T\u1ef1 \u0111\u1ed9ng sync b\u1eadt, t\u1eaft v\u00e0 \u0111\u1ed5i chu k\u1ef3 cho l\u1ecbch n\u00e0y\n- Danh s\u00e1ch chat t\u1ef1 l\u00e0m m\u1edbi sau m\u1ed7i l\u1ea7n sync n\u1ec1n\n- S\u1eeda n\u00fat Sync kh\u00f4ng ch\u1ea1y khi uv c\u00e0i qua mise",
+  "pub_date": "2026-12-04T16:17:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUY2JKRCsrZ1FwSEMwS3FMbXNBeUFQcUs2cTN5eUl1K2szTnlZVlp2RzJPT1NQWko5M29wYXdDV2dyZVM5bjZ2VnB2Sk1ZaFBWSGNuQlhRd3ZDSit4ZmV5NkZOU1BRdXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDgxNjc4CWZpbGU6WmFsbyBWaWV3ZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCkZNcnJoZGpiMlhnMWdkUXlzSmdBUjEwa25kdVF3OEtXWWNVTkI1T3ArVTFXY08wMldMRDFONmdpaHhRVWgxeGhUZHVQQWt4TUhhb0crSGxSNHdTckRBPT0K",
-      "url": "https://github.com/nguyenhuy158/apple-apps/releases/download/zalo-viewer-macos-v0.3.0/zalo-viewer-darwin-aarch64-v0.3.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUY2JKRCsrZ1FwSEFmdmJ4enhIWGpxdmI1K0F0TGM2ZWUvbEd0TTJVcTBoVWlXcFlIa3h6R216WUtRSGdmK0Z5alBzT2VrelFWYXVOeW1admxBRmY2MXhaYTVzWmc5aWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAxMDU0CWZpbGU6WmFsbyBWaWV3ZXIuYXBwLnRhci5negpTdHMwZ29NYStLM3JWZFdJaUhrdmNJVEF6YkRPNk5DdWlqelpKd05WL0lZbUJXeWZKVVFIWkRmWXFpd0w3VHNQVDRlcHFYZWJUSmhNWnBuaXI1ZmNCZz09Cg==",
+      "url": "https://github.com/nguyenhuy158/apple-apps/releases/download/zalo-viewer-macos-v0.4.0/zalo-viewer-darwin-aarch64-v0.4.0.app.tar.gz"
     }
   }
 }

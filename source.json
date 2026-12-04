@@ -91,6 +91,15 @@
       },
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "0.4.0",
+          "date": "2026-12-04",
+          "localizedDescription": "- Không đổi gì trên iPhone; cùng phiên bản 0.4.0 với bản Mac (Mac giờ tự động sync nền bằng launchd)",
+          "size": 2727259,
+          "downloadURL": "https://github.com/nguyenhuy158/ios-apps/releases/download/zalo-viewer-v0.4.0/zalo-viewer-v0.4.0.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "0.3.0",
           "date": "2026-11-19",
